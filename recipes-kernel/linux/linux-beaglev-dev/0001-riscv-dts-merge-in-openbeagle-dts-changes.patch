@@ -115,12 +115,12 @@ index 21c33f165ba9..291fd44140cd 100644
 +
 +	brcmf: wifi@1 {
 +		status = "okay";
-+		compatible = "brcm,bcm43456-fmac", "brcm,bcm4329-fmac";
++		compatible = "cypress,cyw43012-fmac";
 +		reg = <1>;
 +		interrupt-parent = <&gpio2>;
 +		interrupts = <29 IRQ_TYPE_EDGE_FALLING>;
 +		interrupt-names = "host-wake";
-+		reset-gpios = <&gpio2 31 GPIO_ACTIVE_LOW>;
++		//reset-gpios = <&gpio2 31 GPIO_ACTIVE_LOW>;
 +		brcm,ccode-map = "JP-JP-78", "US-Q2-86";
 +	};
 +};
