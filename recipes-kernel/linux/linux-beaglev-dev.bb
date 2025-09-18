@@ -25,6 +25,7 @@ SRC_URI = " \
     file://0002-usb-dwc3-add-T-HEAD-TH1520-usb-driver.patch \
     file://0003-riscv-dts-thead-Add-TH1520-USB-nodes.patch \
     file://0004-riscv-dts-enable-USB-on-beaglev.patch \
+    file://0005-riscv-dts-th1520-beaglev-ahead-set-default-triggers-.patch \
     file://0001-riscv-dts-merge-in-openbeagle-dts-changes.patch \
    "
 

@@ -1,0 +1,42 @@
+From 58412111beed04b940ed6ae44d7fe18ad8005ea6 Mon Sep 17 00:00:00 2001
+From: Koen Kooi <koen@dominion.thruhere.net>
+Date: Tue, 16 Sep 2025 17:37:41 +0200
+Subject: [PATCH 5/5] riscv: dts: th1520-beaglev-ahead: set default triggers
+ for LEDs
+
+Signed-off-by: Koen Kooi <koen@dominion.thruhere.net>
+
+Upstream-Status: Inappropriate [OE-specific]
+---
+ arch/riscv/boot/dts/thead/th1520-beaglev-ahead.dts | 3 +++
+ 1 file changed, 3 insertions(+)
+
+diff --git a/arch/riscv/boot/dts/thead/th1520-beaglev-ahead.dts b/arch/riscv/boot/dts/thead/th1520-beaglev-ahead.dts
+index f1a4cbd67d3c..e881929f72f7 100644
+--- a/arch/riscv/boot/dts/thead/th1520-beaglev-ahead.dts
++++ b/arch/riscv/boot/dts/thead/th1520-beaglev-ahead.dts
+@@ -61,18 +61,21 @@ led-3 {
+ 			gpios = <&gpio4 10 GPIO_ACTIVE_HIGH>;
+ 			color = <LED_COLOR_ID_BLUE>;
+ 			label = "led3";
++			linux,default-trigger = "mmc1";
+ 		};
+ 
+ 		led-4 {
+ 			gpios = <&gpio4 11 GPIO_ACTIVE_HIGH>;
+ 			color = <LED_COLOR_ID_BLUE>;
+ 			label = "led4";
++			linux,default-trigger = "mmc0";
+ 		};
+ 
+ 		led-5 {
+ 			gpios = <&gpio4 12 GPIO_ACTIVE_HIGH>;
+ 			color = <LED_COLOR_ID_BLUE>;
+ 			label = "led5";
++			linux,default-trigger = "heartbeat";
+ 		};
+ 	};
+ };
+-- 
+2.47.3
+
