@@ -34,7 +34,7 @@ index 21c33f165ba9..291fd44140cd 100644
  	gmac0_pins: gmac0-0 {
  		tx-pins {
  			pins = "GMAC0_TX_CLK",
-@@ -228,6 +241,21 @@ rx-pins {
+@@ -231,6 +244,23 @@ rx-pins {
  			slew-rate = <0>;
  		};
  	};
@@ -48,9 +48,11 @@ index 21c33f165ba9..291fd44140cd 100644
 +
 +		wifi-reset {
 +			pins = "GPIO2_31";
-+			bias-pull-up;
++			bias-disable;
 +			drive-strength = <8>;
-+			output-high;
++			input-disable;
++			input-schmitt-disable;
++			slew-rate = <0>;
 +		};
 +	};
  };
