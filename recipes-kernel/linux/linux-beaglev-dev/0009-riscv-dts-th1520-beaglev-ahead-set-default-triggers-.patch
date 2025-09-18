@@ -1,7 +1,7 @@
-From 58412111beed04b940ed6ae44d7fe18ad8005ea6 Mon Sep 17 00:00:00 2001
+From e2d0564d898be6054c97dbf6d604c0c7067edac9 Mon Sep 17 00:00:00 2001
 From: Koen Kooi <koen@dominion.thruhere.net>
 Date: Tue, 16 Sep 2025 17:37:41 +0200
-Subject: [PATCH 5/5] riscv: dts: th1520-beaglev-ahead: set default triggers
+Subject: [PATCH 09/10] riscv: dts: th1520-beaglev-ahead: set default triggers
  for LEDs
 
 Signed-off-by: Koen Kooi <koen@dominion.thruhere.net>
@@ -12,7 +12,7 @@ Upstream-Status: Inappropriate [OE-specific]
  1 file changed, 3 insertions(+)
 
 diff --git a/arch/riscv/boot/dts/thead/th1520-beaglev-ahead.dts b/arch/riscv/boot/dts/thead/th1520-beaglev-ahead.dts
-index f1a4cbd67d3c..e881929f72f7 100644
+index ec4b27a62f4a..1ce5260183d2 100644
 --- a/arch/riscv/boot/dts/thead/th1520-beaglev-ahead.dts
 +++ b/arch/riscv/boot/dts/thead/th1520-beaglev-ahead.dts
 @@ -61,18 +61,21 @@ led-3 {

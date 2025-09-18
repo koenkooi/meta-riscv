@@ -1,7 +1,7 @@
-From 8eb85a8e38ddcc9328b7b21bcb4cfe65a5c07657 Mon Sep 17 00:00:00 2001
+From 582d89350d27a1c5cb782967424daef56997b626 Mon Sep 17 00:00:00 2001
 From: RP38 <raphael.peyre@smile.fr>
 Date: Tue, 27 May 2025 11:43:09 +0200
-Subject: [PATCH 3/4] dt-bindings: reset: Add T-HEAD TH1520 SoC Reset
+Subject: [PATCH 03/10] dt-bindings: reset: Add T-HEAD TH1520 SoC Reset
  Controller
 
 Add a YAML schema for the T-HEAD TH1520 SoC reset controller. This
@@ -93,7 +93,7 @@ index dd844ac8d910..bde8f899a798 100644
  F:	include/linux/firmware/thead/thead,th1520-aon.h
 diff --git a/include/dt-bindings/reset/thead,th1520-reset.h b/include/dt-bindings/reset/thead,th1520-reset.h
 new file mode 100644
-index 000000000000..232ca98a02b0
+index 000000000000..00459f160489
 --- /dev/null
 +++ b/include/dt-bindings/reset/thead,th1520-reset.h
 @@ -0,0 +1,16 @@
@@ -114,5 +114,5 @@ index 000000000000..232ca98a02b0
 +
 +#endif /* _DT_BINDINGS_TH1520_RESET_H */
 -- 
-2.43.0
+2.47.3
 

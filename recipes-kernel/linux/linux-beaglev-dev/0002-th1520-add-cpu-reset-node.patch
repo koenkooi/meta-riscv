@@ -1,8 +1,8 @@
-From 2990648ee785157fc0ce75e1ba03849083e6aae3 Mon Sep 17 00:00:00 2001
+From e0061710e573369ae887202dc44a556118267d95 Mon Sep 17 00:00:00 2001
 From: "https://lore.kernel.org/all/20230518184541.2627-7-jszhang@kernel.org/"
  <https://lore.kernel.org/all/20230518184541.2627-7-jszhang@kernel.org/>
 Date: Thu, 21 Sep 2023 16:47:50 +0800
-Subject: [PATCH 2/4] th1520: add cpu reset node
+Subject: [PATCH 02/10] th1520: add cpu reset node
 
 +		cpurst: cpurst {
 +			compatible = "thead,reset-th1520"; -> "thead,reset-sample";
@@ -42,5 +42,5 @@ index 527336417765..4f8d5bdf396c 100644
  			compatible = "thead,th1520-plic", "thead,c900-plic";
  			reg = <0xff 0xd8000000 0x0 0x01000000>;
 -- 
-2.43.0
+2.47.3
 

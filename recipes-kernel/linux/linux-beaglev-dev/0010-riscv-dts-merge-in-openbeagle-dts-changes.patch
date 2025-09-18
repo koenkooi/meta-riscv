@@ -1,20 +1,19 @@
-From fadac7dd7d567904f0647ca0258e583ba90814c5 Mon Sep 17 00:00:00 2001
+From 77bcc53336fbbe8737435af885266d5ae6629035 Mon Sep 17 00:00:00 2001
 From: Koen Kooi <koen@dominion.thruhere.net>
 Date: Tue, 16 Sep 2025 14:06:24 +0200
-Subject: [PATCH] riscv: dts: merge in openbeagle dts changes
+Subject: [PATCH 10/10] riscv: dts: merge in openbeagle dts changes
 
 Upstream-Status: Inappropriate [OE-specific]
-
 ---
- .../boot/dts/thead/th1520-beaglev-ahead.dts   | 124 ++++++++++++++++++
- arch/riscv/boot/dts/thead/th1520.dtsi         |  81 ++++++++++++
- 2 files changed, 205 insertions(+)
+ .../boot/dts/thead/th1520-beaglev-ahead.dts   | 126 ++++++++++++++++++
+ arch/riscv/boot/dts/thead/th1520.dtsi         |  81 +++++++++++
+ 2 files changed, 207 insertions(+)
 
 diff --git a/arch/riscv/boot/dts/thead/th1520-beaglev-ahead.dts b/arch/riscv/boot/dts/thead/th1520-beaglev-ahead.dts
-index 21c33f165ba9..291fd44140cd 100644
+index 1ce5260183d2..ef35b5de3115 100644
 --- a/arch/riscv/boot/dts/thead/th1520-beaglev-ahead.dts
 +++ b/arch/riscv/boot/dts/thead/th1520-beaglev-ahead.dts
-@@ -136,6 +136,19 @@ led-pins {
+@@ -139,6 +139,19 @@ led-pins {
  };
  
  &padctrl0_apsys {
@@ -58,7 +57,7 @@ index 21c33f165ba9..291fd44140cd 100644
  };
  
  &sdio0 {
-@@ -236,8 +264,104 @@ &sdio0 {
+@@ -239,6 +269,69 @@ &sdio0 {
  	status = "okay";
  };
  
@@ -128,6 +127,8 @@ index 21c33f165ba9..291fd44140cd 100644
  &uart0 {
  	pinctrl-names = "default";
  	pinctrl-0 = <&uart0_pins>;
+@@ -248,3 +341,36 @@ &uart0 {
+ &usb_dwc3 {
  	status = "okay";
  };
 +
@@ -277,5 +278,5 @@ index a53c0f4ede28..067cc3ec6ddf 100644
  			compatible = "thead,th1520-usb";
  			reg = <0xff 0xec03f000 0x0 0x1000>;
 -- 
-2.39.5
+2.47.3
 

@@ -1,7 +1,7 @@
-From f3fc08a7e7ab9527985487746b1a8f33133082c3 Mon Sep 17 00:00:00 2001
+From 9c98edd049882aa34891582f1122eebc1f4750b5 Mon Sep 17 00:00:00 2001
 From: RP38 <raphael.peyre@smile.fr>
 Date: Tue, 27 May 2025 11:43:10 +0200
-Subject: [PATCH 4/4] reset: thead: Add TH1520 reset controller driver
+Subject: [PATCH 04/10] reset: thead: Add TH1520 reset controller driver
 
 Add reset controller driver for the T-HEAD TH1520 SoC that manages
 hardware reset lines for various subsystems. The driver currently
@@ -67,7 +67,7 @@ index 31f9904d13f9..6322a191e2a8 100644
  obj-$(CONFIG_RESET_TI_TPS380X) += reset-tps380x.o
 diff --git a/drivers/reset/reset-th1520.c b/drivers/reset/reset-th1520.c
 new file mode 100644
-index 000000000000..56fdc377bf81
+index 000000000000..7874f0693e1b
 --- /dev/null
 +++ b/drivers/reset/reset-th1520.c
 @@ -0,0 +1,135 @@
@@ -207,5 +207,5 @@ index 000000000000..56fdc377bf81
 +MODULE_DESCRIPTION("T-HEAD TH1520 SoC reset controller");
 +MODULE_LICENSE("GPL");
 -- 
-2.43.0
+2.47.3
 
