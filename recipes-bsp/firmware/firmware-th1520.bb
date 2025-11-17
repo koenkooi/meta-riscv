@@ -8,8 +8,13 @@ LICENSE = "CLOSED"
 SRC_URI = "git://github.com/revyos/th1520-boot-firmware.git;branch=master;protocol=https"
 SRCREV = "725756411ecc20f2c2dbc5ea6b8e5aacc6f83aad"
 
-do_install() {
-    install -m 644 ${S}/addons/boot/light_aon_fpga.bin ${DEPLOY_DIR_IMAGE}/
+inherit deploy
+
+addtask deploy before do_build after do_install
+
+do_deploy() {
+    install -d ${DEPLOYDIR} 
+    install -m 644 ${S}/addons/boot/light_aon_fpga.bin ${DEPLOYDIR}/
 }
 
 COMPATIBLE_MACHINE = "(beaglev-ahead)"
