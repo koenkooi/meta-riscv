@@ -1,7 +1,7 @@
-From e2d0564d898be6054c97dbf6d604c0c7067edac9 Mon Sep 17 00:00:00 2001
+From adf889ecc3c30d15bb32017fbdac4781b66eb3ea Mon Sep 17 00:00:00 2001
 From: Koen Kooi <koen@dominion.thruhere.net>
 Date: Tue, 16 Sep 2025 17:37:41 +0200
-Subject: [PATCH 09/10] riscv: dts: th1520-beaglev-ahead: set default triggers
+Subject: [PATCH 07/15] riscv: dts: th1520-beaglev-ahead: set default triggers
  for LEDs
 
 Signed-off-by: Koen Kooi <koen@dominion.thruhere.net>

@@ -1,0 +1,33 @@
+From fed74c09d4fb9cd49cb23fd7078918000430db5c Mon Sep 17 00:00:00 2001
+From: RP38 <raphael.peyre@smile.fr>
+Date: Tue, 27 May 2025 11:43:09 +0200
+Subject: [PATCH 01/15] dt-bindings: reset: Add T-HEAD TH1520 SoC Reset
+ Controller
+
+Add a YAML schema for the T-HEAD TH1520 SoC reset controller. This
+controller manages resets for subsystems such as the GPU within the
+TH1520 SoC.
+
+Upstream-Status: Submitted
+Reviewed-by: Krzysztof Kozlowski <krzysztof.kozlowski@linaro.org>
+Signed-off-by: Michal Wilczynski <m.wilczynski@samsung.com>
+Signed-off-by: Kanak Shilledar <kanakshilledar111@protonmail.com>
+---
+ MAINTAINERS | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/MAINTAINERS b/MAINTAINERS
+index 97d958c945e4..50beee71d95e 100644
+--- a/MAINTAINERS
++++ b/MAINTAINERS
+@@ -21749,6 +21749,7 @@ L:	linux-riscv@lists.infradead.org
+ S:	Maintained
+ T:	git https://github.com/pdp7/linux.git
+ F:	Documentation/devicetree/bindings/clock/thead,th1520-clk-ap.yaml
++F:	Documentation/devicetree/bindings/reset/thead,th1520-reset.yaml
+ F:	Documentation/devicetree/bindings/firmware/thead,th1520-aon.yaml
+ F:	Documentation/devicetree/bindings/mailbox/thead,th1520-mbox.yaml
+ F:	Documentation/devicetree/bindings/net/thead,th1520-gmac.yaml
+-- 
+2.47.3
+

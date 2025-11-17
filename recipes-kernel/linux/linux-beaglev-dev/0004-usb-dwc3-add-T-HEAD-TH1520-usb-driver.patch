@@ -1,7 +1,7 @@
-From e8defa49bccd44aafd2bfa9b2de3e8ab5fdad57a Mon Sep 17 00:00:00 2001
+From fe51d673346471827beb130020f2a6af0db838ff Mon Sep 17 00:00:00 2001
 From: Jisheng Zhang <jszhang@kernel.org>
 Date: Thu, 28 Sep 2023 00:42:22 +0800
-Subject: [PATCH 06/10] usb: dwc3: add T-HEAD TH1520 usb driver
+Subject: [PATCH 04/15] usb: dwc3: add T-HEAD TH1520 usb driver
 
 Adds TH1520 Glue layer to support USB controller on T-HEAD TH1520 SoC.
 There is a DesignWare USB3 DRD core in TH1520 SoCs, the dwc3 core is
@@ -38,10 +38,10 @@ index 310d182e10b5..d9e5ffa61ba5 100644
 +
  endif
 diff --git a/drivers/usb/dwc3/Makefile b/drivers/usb/dwc3/Makefile
-index 124eda2522d9..79afa5c03c10 100644
+index 830e6c9e5fe0..6c361d9355f7 100644
 --- a/drivers/usb/dwc3/Makefile
 +++ b/drivers/usb/dwc3/Makefile
-@@ -56,3 +56,4 @@ obj-$(CONFIG_USB_DWC3_IMX8MP)		+= dwc3-imx8mp.o
+@@ -57,3 +57,4 @@ obj-$(CONFIG_USB_DWC3_IMX8MP)		+= dwc3-imx8mp.o
  obj-$(CONFIG_USB_DWC3_XILINX)		+= dwc3-xilinx.o
  obj-$(CONFIG_USB_DWC3_OCTEON)		+= dwc3-octeon.o
  obj-$(CONFIG_USB_DWC3_RTK)		+= dwc3-rtk.o

@@ -1,13 +1,13 @@
-From 77bcc53336fbbe8737435af885266d5ae6629035 Mon Sep 17 00:00:00 2001
+From f2afa7a4f4ffb10a7ab2a432ce5b9e26bb15cd27 Mon Sep 17 00:00:00 2001
 From: Koen Kooi <koen@dominion.thruhere.net>
 Date: Tue, 16 Sep 2025 14:06:24 +0200
-Subject: [PATCH 10/10] riscv: dts: merge in openbeagle dts changes
+Subject: [PATCH 08/15] riscv: dts: merge in openbeagle dts changes
 
 Upstream-Status: Inappropriate [OE-specific]
 ---
  .../boot/dts/thead/th1520-beaglev-ahead.dts   | 126 ++++++++++++++++++
- arch/riscv/boot/dts/thead/th1520.dtsi         |  81 +++++++++++
- 2 files changed, 207 insertions(+)
+ arch/riscv/boot/dts/thead/th1520.dtsi         |  60 +++++++++
+ 2 files changed, 186 insertions(+)
 
 diff --git a/arch/riscv/boot/dts/thead/th1520-beaglev-ahead.dts b/arch/riscv/boot/dts/thead/th1520-beaglev-ahead.dts
 index 1ce5260183d2..ef35b5de3115 100644
@@ -165,32 +165,10 @@ index 1ce5260183d2..ef35b5de3115 100644
 +	status = "okay";
 +};
 diff --git a/arch/riscv/boot/dts/thead/th1520.dtsi b/arch/riscv/boot/dts/thead/th1520.dtsi
-index a53c0f4ede28..067cc3ec6ddf 100644
+index dcea644e7a06..01ed3ea51607 100644
 --- a/arch/riscv/boot/dts/thead/th1520.dtsi
 +++ b/arch/riscv/boot/dts/thead/th1520.dtsi
-@@ -6,6 +6,7 @@
- 
- #include <dt-bindings/interrupt-controller/irq.h>
- #include <dt-bindings/clock/thead,th1520-clk-ap.h>
-+#include <dt-bindings/power/thead,th1520-power.h>
- 
- / {
- 	compatible = "thead,th1520";
-@@ -229,6 +230,13 @@ stmmac_axi_config: stmmac-axi-config {
- 		snps,blen = <0 0 64 32 0 0 0>;
- 	};
- 
-+	aon: aon {
-+		compatible = "thead,th1520-aon";
-+		mboxes = <&mbox_910t 1>;
-+		mbox-names = "aon";
-+		#power-domain-cells = <1>;
-+	};
-+
- 	soc {
- 		compatible = "simple-bus";
- 		interrupt-parent = <&plic>;
-@@ -382,6 +390,66 @@ uart3: serial@ffe7f04000 {
+@@ -393,6 +393,66 @@ uart3: serial@ffe7f04000 {
  			status = "disabled";
  		};
  
@@ -257,26 +235,6 @@ index a53c0f4ede28..067cc3ec6ddf 100644
  		gpio@ffe7f34000 {
  			compatible = "snps,dw-apb-gpio";
  			reg = <0xff 0xe7f34000 0x0 0x1000>;
-@@ -503,6 +571,19 @@ misc_sysreg: misc_sysreg@ffec02c000 {
- 			reg = <0xff 0xec02c000 0x0 0x1000>;
- 		};
- 
-+		rst: reset-controller@ffef528000 {
-+			compatible = "thead,th1520-reset";
-+			reg = <0xff 0xef528000 0x0 0x4f>;
-+			#reset-cells = <1>;
-+		};
-+
-+		clk_vo: clock-controller@ffef528050 {
-+			compatible = "thead,th1520-clk-vo";
-+			reg = <0xff 0xef528050 0x0 0xfb0>;
-+			clocks = <&clk CLK_VIDEO_PLL>;
-+			#clock-cells = <1>;
-+		};
-+
- 		usb: usb@ffec03f000 {
- 			compatible = "thead,th1520-usb";
- 			reg = <0xff 0xec03f000 0x0 0x1000>;
 -- 
 2.47.3
 

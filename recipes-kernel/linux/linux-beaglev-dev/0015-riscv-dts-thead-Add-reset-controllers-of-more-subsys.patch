@@ -1,0 +1,89 @@
+From aa370b8dfd85e642ca634e0ff0c9a90843f99092 Mon Sep 17 00:00:00 2001
+From: Yao Zi <ziyao@disroot.org>
+Date: Tue, 14 Oct 2025 13:10:32 +0000
+Subject: [PATCH 15/15] riscv: dts: thead: Add reset controllers of more
+ subsystems for TH1520
+
+Describe reset controllers for VI, MISC, AP, DSP and AO subsystems. The
+one for AO subsystem is marked as reserved, since it may be used by AON
+firmware.
+
+Upstream-Status: Submitted
+Signed-off-by: Yao Zi <ziyao@disroot.org>
+Reviewed-by: Drew Fustini <fustini@kernel.org>
+---
+ arch/riscv/boot/dts/thead/th1520.dtsi | 37 +++++++++++++++++++++++++++
+ 1 file changed, 37 insertions(+)
+
+diff --git a/arch/riscv/boot/dts/thead/th1520.dtsi b/arch/riscv/boot/dts/thead/th1520.dtsi
+index 01ed3ea51607..1c10dab3cae0 100644
+--- a/arch/riscv/boot/dts/thead/th1520.dtsi
++++ b/arch/riscv/boot/dts/thead/th1520.dtsi
+@@ -277,6 +277,12 @@ clint: timer@ffdc000000 {
+ 					      <&cpu3_intc 3>, <&cpu3_intc 7>;
+ 		};
+ 
++		rst_vi: reset-controller@ffe4040100 {
++			compatible = "thead,th1520-reset-vi";
++			reg = <0xff 0xe4040100 0x0 0x8>;
++			#reset-cells = <1>;
++		};
++
+ 		spi0: spi@ffe700c000 {
+ 			compatible = "thead,th1520-spi", "snps,dw-apb-ssi";
+ 			reg = <0xff 0xe700c000 0x0 0x1000>;
+@@ -562,6 +568,18 @@ uart2: serial@ffec010000 {
+ 			status = "disabled";
+ 		};
+ 
++		rst_misc: reset-controller@ffec02c000 {
++			compatible = "thead,th1520-reset-misc";
++			reg = <0xff 0xec02c000 0x0 0x18>;
++			#reset-cells = <1>;
++		};
++
++		rst_vp: reset-controller@ffecc30000 {
++			compatible = "thead,th1520-reset-vp";
++			reg = <0xff 0xecc30000 0x0 0x14>;
++			#reset-cells = <1>;
++		};
++
+ 		clk: clock-controller@ffef010000 {
+ 			compatible = "thead,th1520-clk-ap";
+ 			reg = <0xff 0xef010000 0x0 0x1000>;
+@@ -569,6 +587,18 @@ clk: clock-controller@ffef010000 {
+ 			#clock-cells = <1>;
+ 		};
+ 
++		rst_ap: reset-controller@ffef014000 {
++			compatible = "thead,th1520-reset-ap";
++			reg = <0xff 0xef014000 0x0 0x1000>;
++			#reset-cells = <1>;
++		};
++
++		rst_dsp: reset-controller@ffef040028 {
++			compatible = "thead,th1520-reset-dsp";
++			reg = <0xff 0xef040028 0x0 0x4>;
++			#reset-cells = <1>;
++		};
++
+ 		gpu: gpu@ffef400000 {
+ 			compatible = "thead,th1520-gpu", "img,img-bxm-4-64",
+ 				     "img,img-rogue";
+@@ -764,6 +794,13 @@ aogpio: gpio-controller@0 {
+ 			};
+ 		};
+ 
++		rst_ao: reset-controller@fffff44000 {
++			compatible = "thead,th1520-reset-ao";
++			reg = <0xff 0xfff44000 0x0 0x2000>;
++			#reset-cells = <1>;
++			status = "reserved";
++		};
++
+ 		padctrl_aosys: pinctrl@fffff4a000 {
+ 			compatible = "thead,th1520-pinctrl";
+ 			reg = <0xff 0xfff4a000 0x0 0x2000>;
+-- 
+2.47.3
+

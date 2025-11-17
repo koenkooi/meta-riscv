@@ -1,7 +1,7 @@
-From 4d3452173d68539502be1b39e008cbae47613bf9 Mon Sep 17 00:00:00 2001
+From 326890779569c8cf21f4d884b15ae67adabe5dde Mon Sep 17 00:00:00 2001
 From: Koen Kooi <koen@dominion.thruhere.net>
 Date: Tue, 16 Sep 2025 16:16:40 +0200
-Subject: [PATCH 08/10] riscv: dts: enable USB on beaglev
+Subject: [PATCH 06/15] riscv: dts: enable USB on beaglev
 
 Upstream-Status: Inappropriate [OE-specific]
 

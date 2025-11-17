@@ -1,7 +1,7 @@
-From 72951ed6104cae84ecb117e93c983e57d930fb2d Mon Sep 17 00:00:00 2001
+From 8beed408a19aafd65a92d5b2ec23f11d1a088ece Mon Sep 17 00:00:00 2001
 From: Jisheng Zhang <jszhang@kernel.org>
 Date: Thu, 21 Sep 2023 13:51:56 +0800
-Subject: [PATCH 07/10] riscv: dts: thead: Add TH1520 USB nodes
+Subject: [PATCH 05/15] riscv: dts: thead: Add TH1520 USB nodes
 
 Signed-off-by: Jisheng Zhang <jszhang@kernel.org>
 Signed-off-by: Emil Renner Berthing <emil.renner.berthing@canonical.com>
@@ -11,10 +11,10 @@ Upstream-Status: Submitted
  1 file changed, 23 insertions(+)
 
 diff --git a/arch/riscv/boot/dts/thead/th1520.dtsi b/arch/riscv/boot/dts/thead/th1520.dtsi
-index 4f8d5bdf396c..a53c0f4ede28 100644
+index e680d1a7c821..dcea644e7a06 100644
 --- a/arch/riscv/boot/dts/thead/th1520.dtsi
 +++ b/arch/riscv/boot/dts/thead/th1520.dtsi
-@@ -498,6 +498,29 @@ clk: clock-controller@ffef010000 {
+@@ -536,6 +536,29 @@ clk_vo: clock-controller@ffef528050 {
  			#clock-cells = <1>;
  		};
  
